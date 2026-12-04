@@ -241,7 +241,14 @@ describe("buildApply / buildRevert", () => {
 
 	it("turns the bank transaction into a parent with item children like Actual's own split", () => {
 		const { batch, change } = buildApply(plan.rows[0], parent, ids, () => "now");
-		expect(batch.updated).toEqual([{ id: "p1", is_parent: true, category: null, notes: orderNoteUrl(A) }]);
+		expect(batch.updated).toEqual([
+			{
+				id: "p1",
+				is_parent: true,
+				category: null,
+				notes: `${orderNoteUrl(A)} #Amazon-Order-ID ${A} #Amazon-Product-Name-Split-1 Widget #Amazon-Cost-Split-1 USD 21.60 #Amazon-Product-Name-Split-2 Gadget #Amazon-Cost-Split-2 USD 10.80`,
+			},
+		]);
 		expect(batch.added?.map((c) => [c.notes, c.amount, c.parent_id, c.is_child, c.payee, c.account, c.date, c.cleared, c.category])).toEqual([
 			["Widget", -2160, "p1", true, "payee-amazon", "acct", "2026-10-21", true, "cat-old"],
 			["Gadget", -1080, "p1", true, "payee-amazon", "acct", "2026-10-21", true, "cat-old"],
@@ -270,7 +277,9 @@ describe("buildApply / buildRevert", () => {
 			OPTS,
 		);
 		const { batch, change } = buildApply(one.rows[0], { ...parent, amount: -750 }, ids);
-		expect(batch.updated).toEqual([{ id: "p1", is_parent: true, category: null, notes: orderNoteUrl(B) }]);
+		expect(batch.updated).toEqual([
+			{ id: "p1", is_parent: true, category: null, notes: `${orderNoteUrl(B)} #Amazon-Order-ID ${B} #Amazon-Product-Name Book` },
+		]);
 		expect(batch.added?.map((c) => [c.notes, c.amount, c.parent_id])).toEqual([["Book", -750, "p1"]]);
 		expect(buildRevert(change).deleted).toEqual(change.childIds.map((id) => ({ id })));
 	});

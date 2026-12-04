@@ -5,6 +5,7 @@ import type { ParsedOrder } from "../retailers/amazon/parse-order";
 import type { ParsedTransaction } from "../retailers/amazon/parse-transactions";
 import { computeItemSplits, computeItemSplitsFromBreakdown } from "../splitting/compute-item-splits";
 import { AmbiguousSplitError, type ItemSplit, ReconciliationError } from "../splitting/types";
+import { NOTER_ORDER_ID_TAG } from "./noter-tags";
 
 /**
  * Port of the Python CLI's sync.run_sync decision logic (amazon_actual_sync/sync.py), minus the
@@ -107,7 +108,12 @@ export function isAmazonPayee(name: string | null, substrings: string[]): boolea
 export function alreadyProcessed(t: ActualTxn): boolean {
 	if (t.isParent || t.isChild) return true;
 	const notes = t.notes ?? "";
-	return notes.includes(ORDER_NOTE_PREFIX) || notes.includes("amazon.com/gp/your-account/order-details");
+	// NOTER_ORDER_ID_TAG also covers transactions the CSV-based actual-ecommerce-noter already handled.
+	return (
+		notes.includes(ORDER_NOTE_PREFIX) ||
+		notes.includes("amazon.com/gp/your-account/order-details") ||
+		notes.includes(NOTER_ORDER_ID_TAG)
+	);
 }
 
 export function chargeFromTransaction(t: ParsedTransaction): Charge | null {

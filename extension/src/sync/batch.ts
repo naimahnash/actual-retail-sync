@@ -1,4 +1,5 @@
 import { orderNoteUrl, type PlanRow } from "./plan";
+import { noterParentNotes } from "./noter-tags";
 
 /**
  * Builds the `transactions-batch-update` payloads that apply (and undo) a plan row, the same
@@ -102,7 +103,14 @@ export function buildApply(
 	return {
 		batch: {
 			added: children,
-			updated: [{ id: parent.id, is_parent: true, category: null, notes: link }],
+			updated: [
+				{
+					id: parent.id,
+					is_parent: true,
+					category: null,
+					notes: noterParentNotes({ orderNumber, orderPlacedDate: row.order.orderPlacedDate, splits: row.splits, link }),
+				},
+			],
 		},
 		change: {
 			parentId: parent.id,
