@@ -8,3 +8,4 @@ extension/tests/fixtures/live/
 
 # end-to-end test screenshots
 extension/e2e/.shots/
+extension/tests/fixtures/target/private/

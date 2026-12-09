@@ -1,0 +1,128 @@
+{
+ "store_receipt_id": "6735-3089-5180-0719",
+ "store_id": "2767",
+ "order_type": "STORES",
+ "order_placed_source": "STORES",
+ "order_date": "2026-12-02T20:21:44.000Z",
+ "packages": [
+  {
+   "grouping_metadata": {
+    "status": "STAT_STORE_PURCHASE"
+   },
+   "order_lines": [
+    {
+     "order_line_id": "f571a07c-ee8d-11f1-a85f-5546a8aca0f0",
+     "quantity": 1,
+     "item": {
+      "tcin": "26409867",
+      "description": "Sample item 29 (Arts, Crafts And Sewing)",
+      "unit_price": "5.00",
+      "list_price": "5.00",
+      "product_classification": {
+       "product_type": "106032",
+       "product_subtype": "105641",
+       "product_type_name": "STATIONERY & OFFICE SUPPLIES",
+       "product_subtype_name": "ARTS, CRAFTS AND SEWING",
+       "merchandise_type": "109390",
+       "merchandise_type_name": "crafting tools and supplies"
+      },
+      "fragile": false
+     },
+     "line_type": "REGULARITEM",
+     "order_line_key": "f516a16c-ee4d-72f5-a59f-8453a4aca4f4"
+    },
+    {
+     "order_line_id": "f679c1a9-ee8d-11f1-9f42-a12585adae73",
+     "quantity": 1,
+     "item": {
+      "tcin": "53515227",
+      "description": "Sample item 30 (Arts, Crafts And Sewing)",
+      "unit_price": "10.00",
+      "list_price": "10.00",
+      "product_classification": {
+       "product_type": "106032",
+       "product_subtype": "105641",
+       "product_type_name": "STATIONERY & OFFICE SUPPLIES",
+       "product_subtype_name": "ARTS, CRAFTS AND SEWING",
+       "merchandise_type": "112201",
+       "merchandise_type_name": "Drawing and Coloring Tools"
+      },
+      "fragile": false
+     },
+     "line_type": "REGULARITEM",
+     "order_line_key": "f401c5a1-ee4d-72f5-1f98-a68171adae54"
+    },
+    {
+     "order_line_id": "f75f66c0-ee8d-11f1-9f42-c9e8550643ba",
+     "quantity": 1,
+     "item": {
+      "tcin": "56300661",
+      "description": "Sample item 31 (Home Decor)",
+      "unit_price": "5.00",
+      "list_price": "5.00",
+      "product_classification": {
+       "product_type": "535",
+       "product_subtype": "63",
+       "product_type_name": "HOME",
+       "product_subtype_name": "HOME DECOR",
+       "merchandise_type": "108311",
+       "merchandise_type_name": "candles and candle holders"
+      },
+      "fragile": true
+     },
+     "line_type": "REGULARITEM",
+     "order_line_key": "f23f39c4-ee4d-72f5-1f98-c1e3528354ba"
+    }
+   ],
+   "fulfillment": {
+    "status": {
+     "code": "3700.003",
+     "key": "STAT_STORE_PURCHASE",
+     "date": "2026-12-02T20:21:29.000Z"
+    }
+   }
+  }
+ ],
+ "summary": {
+  "total_adjustments": 1.0,
+  "total_product_price": 20.0,
+  "total_taxes": 2.04,
+  "grand_total": 21.04,
+  "saved_redcard_discount": "1.00",
+  "saved_cartwheel_discount": "0.00",
+  "adjustments": [
+   {
+    "promo_id": "140841154",
+    "promo_description": "Target Circle Card 5%",
+    "promo_group": "PROMOTION",
+    "promo_value": 1.0
+   }
+  ]
+ },
+ "addresses": [
+  {
+   "first_name": "Oakland-Emeryville",
+   "address_line1": "1555 40th Street",
+   "city": "Emeryville",
+   "state": "CA",
+   "zip_code": "94608-3515",
+   "country": "US",
+   "phone_number": "5102850559",
+   "type": "STORE",
+   "store_id": "Oakland-Emeryville"
+  }
+ ],
+ "self_receipt_id": "0-9900-6377-8688-4213-9",
+ "gift_receipt_id": "2-2577-2762-8571-2662-8",
+ "payments": [
+  {
+   "amount": 21.04,
+   "card_number": "0000",
+   "payment_type": "TARGETDEBIT",
+   "payment_subtype": "NONE",
+   "guest_display_payment_type": "Target Circle Debit Card",
+   "paid_by_wallet": false
+  }
+ ],
+ "related_gift_card_orders": []
+}

@@ -1,0 +1,2009 @@
+{
+ "orders": [
+  {
+   "order_number": "320161720633436",
+   "order_date": "2026-11-24T20:55:56.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 47.41
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "d664cb6f3a00b86db69088ceb47caf26794cef6b6f83e3b232e6bd039e181740",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "3ZWA91838477514764",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-27T06:00:00.000Z",
+      "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+      "status_date": "2026-11-25T20:02:58Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-25T20:02:58Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-27T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-27T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-27T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-27T06:00:00.000Z",
+       "estimated_start_date": "2026-11-25T20:02:58Z",
+       "estimated_end_date": "2026-11-25T20:02:58Z",
+       "fulfilled_date": "2026-11-25T20:02:58Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "b7d51341-e848-11f1-a428-e146ae7dad80",
+       "order_line_key": "000233864457405198431571591913",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "930083355661689576670606746413_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "30915577",
+        "description": "Sample item 1"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "894b561218a2355289e9f470522ddc72853c0679c710e3b5d410a862ea03c974",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "3Z623WY4YW99896136",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-12-04T06:00:00.000Z",
+      "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+      "status_date": "2026-12-02T19:13:04Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-12-02T19:13:04Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-12-04T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-12-04T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-12-04T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-12-04T06:00:00.000Z",
+       "estimated_start_date": "2026-12-02T19:13:04Z",
+       "estimated_end_date": "2026-12-02T19:13:04Z",
+       "fulfilled_date": "2026-12-02T19:13:04Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "3ad9d601-e848-11f1-8bce-1b8dc2c40569",
+       "order_line_key": "547200629138377907835092991874",
+       "original_quantity": 2.0,
+       "quantity": 2.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "674238864526154057272395642705_STAT_DELIVERED_9",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "7706744046",
+        "description": "Sample item 2"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "25df98783bfb28422376ea9f5d747dad016da05ab79379e5001d9ede5db78300",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C32505491627700",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-25T06:00:00.000Z",
+      "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+      "status_date": "2026-11-26T23:57:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-26T23:57:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-25T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-25T06:00:00.000Z",
+       "estimated_start_date": "2026-11-26T23:57:00Z",
+       "estimated_end_date": "2026-11-26T23:57:00Z",
+       "fulfilled_date": "2026-11-26T23:57:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "62a08661-e849-11f1-b937-698a95b6d756",
+       "order_line_key": "799908910506764506240553378061",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "461373676563039992812523177371_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "27521011",
+        "description": "Sample item 3"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "b22aba30-e848-11f1-8c12-13302e1178dd",
+       "order_line_key": "740663154881440401184945014747",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "050112945796955258484939024720_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "01510120",
+        "description": "Sample item 4"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "915396686574308",
+   "order_date": "2026-11-22T06:30:22.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 56.26
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "ad663b9718f20242a0540b5f1b711a5ef6a5cbd88bfa153fde720181e9fd5699",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "3ZY1F9456463361156",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-25T06:00:00.000Z",
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "status_date": "2026-11-28T21:41:25Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-28T21:41:25Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-25T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-25T06:00:00.000Z",
+       "estimated_start_date": "2026-11-28T21:41:25Z",
+       "estimated_end_date": "2026-11-28T21:41:25Z",
+       "fulfilled_date": "2026-11-28T21:41:25Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "10aa35c1-e5f3-11f1-923d-fd4933d865a4",
+       "order_line_key": "915669907927300013881914966819",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "030327163944015937996931156981_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "88854405",
+        "description": "Sample item 5"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "cfb6e9ac1c69328af49f6d5711e0594994e5aaa35aeb469134cec91a9b40ff6a",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "5474223205313588428476",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-12-01T06:00:00.000Z",
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "status_date": "2026-11-29T01:28:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-29T01:28:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-12-01T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-12-01T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-12-01T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-12-01T06:00:00.000Z",
+       "estimated_start_date": "2026-11-29T01:28:00Z",
+       "estimated_end_date": "2026-11-29T01:28:00Z",
+       "fulfilled_date": "2026-11-29T01:28:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "991cf0c1-e632-11f1-ae02-8df5626b3377",
+       "order_line_key": "002352159670693590069632741253",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "916226651547487223972229556729_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "49135556",
+        "description": "Sample item 6"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "e26990e235b408d76c030ebd22fe05c5ab33d47b48471a289b3045f428672d1e",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "3ZY1F013YW84526940",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-25T06:00:00.000Z",
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "status_date": "2026-11-26T01:14:00Z",
+      "fulfillment_method": "No Rush",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "No Rush",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-26T01:14:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-25T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-25T06:00:00.000Z",
+       "estimated_start_date": "2026-11-26T01:14:00Z",
+       "estimated_end_date": "2026-11-26T01:14:00Z",
+       "fulfilled_date": "2026-11-26T01:14:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "6c30a051-e634-11f1-9549-eb4a8a11341a",
+       "order_line_key": "472597630151038861981506804515",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "508899995276672311134587324252_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "66017162",
+        "description": "Sample item 7"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "3d7283b6aa5732069ef8222d00c6057c98a2257bcd14b3dbbdf6d47b9666005f",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C94575448189847",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-30T06:00:00.000Z",
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "status_date": "2026-11-25T04:00:00Z",
+      "fulfillment_method": "No Rush",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "No Rush",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-25T04:00:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-30T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-30T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-30T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-30T06:00:00.000Z",
+       "estimated_start_date": "2026-11-25T04:00:00Z",
+       "estimated_end_date": "2026-11-25T04:00:00Z",
+       "fulfilled_date": "2026-11-25T04:00:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "18f98261-e63b-11f1-9d56-cbc90d46a4ca",
+       "order_line_key": "051107894794996171584799872086",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "206552820881801168305529651358_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "72450054",
+        "description": "Sample item 8"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "bd3c40ac679e117f9181ec6c08d0200f76b743c38ad7788f02262b93447a899c",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C16872399407455",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-23T06:00:00.000Z",
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "status_date": "2026-11-25T04:00:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "3285b402-e63e-11f1-933a-0e10224868b2",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-25T04:00:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-23T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-23T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-23T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-23T06:00:00.000Z",
+       "estimated_start_date": "2026-11-25T04:00:00Z",
+       "estimated_end_date": "2026-11-25T04:00:00Z",
+       "fulfilled_date": "2026-11-25T04:00:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "93cbb331-e63d-11f1-acfc-c1f526f3bba7",
+       "order_line_key": "530648642887791576250140302790",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "799987671697179744930344075640_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "30344059",
+        "description": "Sample item 9"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "118500837254996",
+   "order_date": "2026-11-18T20:05:45.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "70e60cef-e38b-11f1-9f27-0a101b5fcd02",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 88.38
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "3fd244edde22e06dba8766e346c5ad5a115cf69b6e57a42a5cc952c583ea18fa",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "451660506614",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-21T06:00:00.000Z",
+      "address_id": "70e60cef-e38b-11f1-9f27-0a101b5fcd02",
+      "status_date": "2026-11-20T23:22:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "70e60cef-e38b-11f1-9f27-0a101b5fcd02",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-20T23:22:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-21T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-21T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-21T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-21T06:00:00.000Z",
+       "estimated_start_date": "2026-11-20T23:22:00Z",
+       "estimated_end_date": "2026-11-20T23:22:00Z",
+       "fulfilled_date": "2026-11-20T23:22:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "cf3217b1-e2c4-11f1-b068-bdfbcbe45dcf",
+       "order_line_key": "032608618963039105255676493916",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "259967877267612391855510137627_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "90010393",
+        "description": "Sample item 10"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "c39fc051-e2c4-11f1-a98d-4999459f2d1a",
+       "order_line_key": "830493038911359318232872930626",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "717471358413094500949164451255_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "72189524",
+        "description": "Sample item 11"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "90623a60-e2c4-11f1-a0b6-23d7b927b65a",
+       "order_line_key": "666613115649355531594793145925",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "879708525984287718811405167981_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "83060336",
+        "description": "Sample item 12"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "f412b491-e2c4-11f1-beb2-f38c68c0471d",
+       "order_line_key": "342776067641691771108281523803",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "402701174636031232099989650596_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "27106523",
+        "description": "Sample item 13"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "f8a7f421-e2c4-11f1-b157-d17b4110264a",
+       "order_line_key": "525705333327833505709045560541",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "745688626450004050565742010961_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "94168830",
+        "description": "Sample item 14"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "651d4341-e2c4-11f1-8de9-c7d5f8297dd2",
+       "order_line_key": "518388543278490918361520856208",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "175605975107670266405862449935_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "47414272",
+        "description": "Sample item 15"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "86f1b191-e2c4-11f1-b11d-f1abafc7b020",
+       "order_line_key": "057983381800015066911576695966",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "176436379301555000264503744527_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "23649801",
+        "description": "Sample item 16"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "e9a29610-e2c4-11f1-be5c-a38918795781",
+       "order_line_key": "618127913637777114456120529914",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "613307157673496810171150564445_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "47625215",
+        "description": "Sample item 17"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "456953797230199",
+   "order_date": "2026-11-10T01:19:34.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": true,
+   "addresses": [
+    {
+     "address_id": "ca27cfb4-dca4-11f1-984a-0e101305b5b6",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 29.45
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "9f62bef133189460dfd116845d577ae160ee55208ef46b50aea6f3ebbb6f9de3",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "2018110132467238130275",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-14T06:00:00.000Z",
+      "address_id": "ca27cfb4-dca4-11f1-984a-0e101305b5b6",
+      "status_date": "2026-11-13T21:57:35Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "ca27cfb4-dca4-11f1-984a-0e101305b5b6",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-13T21:57:35Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-14T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-14T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-14T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-14T06:00:00.000Z",
+       "estimated_start_date": "2026-11-13T21:57:35Z",
+       "estimated_end_date": "2026-11-13T21:57:35Z",
+       "fulfilled_date": "2026-11-13T21:57:35Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "21886030-dbe7-11f1-95b6-0b384657d23a",
+       "order_line_key": "789138191541327596201014528355",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "779111723255693401376544259712_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "99174866",
+        "description": "Sample item 18"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "111139867636340",
+   "order_date": "2026-11-10T01:19:34.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "c9efa97e-dca4-11f1-b2b9-0a10147ee35f",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 18.91
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "1da04b96aa3efd542a7767d86769c9304d22c63f9547f5deaa51e6e47d5abb6d",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C46090807058980",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-11T06:00:00.000Z",
+      "address_id": "c9efa97e-dca4-11f1-b2b9-0a10147ee35f",
+      "status_date": "2026-11-12T04:32:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "c9efa97e-dca4-11f1-b2b9-0a10147ee35f",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-12T04:32:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-11T06:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-11T06:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-11T06:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-11T06:00:00.000Z",
+       "estimated_start_date": "2026-11-12T04:32:00Z",
+       "estimated_end_date": "2026-11-12T04:32:00Z",
+       "fulfilled_date": "2026-11-12T04:32:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "58fe86c1-dbe7-11f1-abc4-f54bc776089b",
+       "order_line_key": "219370307638930135044254747164",
+       "original_quantity": 3.0,
+       "quantity": 3.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "463277189168489847905796228103_STAT_DELIVERED_1",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "55908020",
+        "description": "Sample item 19"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "180628873719001",
+   "order_date": "2026-10-31T02:53:56.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "50befe9a-d4d6-11f1-b709-0a10146d654a",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 38.72
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "6d68f3ea76d91454d55ec6284221c6bff05a6f69ade5a68ee6e861ab5ef95a3f",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C38671128426906",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-11-01T05:00:00.000Z",
+      "address_id": "50befe9a-d4d6-11f1-b709-0a10146d654a",
+      "status_date": "2026-11-02T02:28:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "50befe9a-d4d6-11f1-b709-0a10146d654a",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-11-02T02:28:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-11-01T05:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-11-01T05:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-11-01T05:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-11-01T05:00:00.000Z",
+       "estimated_start_date": "2026-11-02T02:28:00Z",
+       "estimated_end_date": "2026-11-02T02:28:00Z",
+       "fulfilled_date": "2026-11-02T02:28:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "d5d40300-d4d5-11f1-b999-150e2ae0815a",
+       "order_line_key": "928948123853881045352501245427",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "099333710156618199371337965316_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "93328815",
+        "description": "Sample item 20"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "14b62fd0-d4d6-11f1-953b-c59735cb9672",
+       "order_line_key": "588724053838096102199325267701",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "029815210432379322670515167062_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "55818362",
+        "description": "Sample item 21"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "bee928f1-d4d5-11f1-ab50-c541db31f83a",
+       "order_line_key": "141454529981849883810794167974",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "388398367382951694779440455747_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "74264499",
+        "description": "Sample item 22"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "916611615037955",
+   "order_date": "2026-09-11T00:42:14.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "a22e5734-ad79-11f1-b965-0a1018323ac9",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 12.63
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "a5d6a748e6a5b202b305f9e9db296f4306453325c059d93dd8193ce14474eccd",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C22844292402228",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-09-13T05:00:00.000Z",
+      "address_id": "a22e5734-ad79-11f1-b965-0a1018323ac9",
+      "status_date": "2026-09-14T00:55:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "a22e5734-ad79-11f1-b965-0a1018323ac9",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-09-14T00:55:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-09-13T05:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-09-13T05:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-09-13T05:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-09-13T05:00:00.000Z",
+       "estimated_start_date": "2026-09-14T00:55:00Z",
+       "estimated_end_date": "2026-09-14T00:55:00Z",
+       "fulfilled_date": "2026-09-14T00:55:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "e30d1e71-ad76-11f1-9019-c733d61839c9",
+       "order_line_key": "995548941329014442328655277205",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "099315917833740013004501035776_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "42356696",
+        "description": "Sample item 23"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "740379993013326",
+   "order_date": "2026-08-25T02:45:54.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "BUYNOW",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "177b758a-a02f-11f1-99cf-0a1045b457c0",
+     "first_name": "Test",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 32.29
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "57228d716ae868a9dc8810c28a3d5f89920576d50e28676b5cf6ad6eddcc1552",
+     "sorting_key": 3,
+     "grouping_metadata": {
+      "fulfillment_type": "StorePickup",
+      "status": "STAT_ORDER_PICKED_UP",
+      "estimated_delivery_date": "2026-08-24T05:00:00.000Z",
+      "node_id": "2767",
+      "address_id": "177b758a-a02f-11f1-99cf-0a1045b457c0",
+      "status_date": "2026-08-25T20:15:28.000Z",
+      "fulfillment_method": "Store Pickup",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "177b758a-a02f-11f1-99cf-0a1045b457c0",
+      "fulfillment_type": "StorePickup",
+      "fulfillment_method": "Store Pickup",
+      "node_id": "2767",
+      "pre_order": false,
+      "status": {
+       "code": "3700.003",
+       "key": "STAT_ORDER_PICKED_UP",
+       "date": "2026-08-25T20:15:28.000Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-08-24T05:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-08-24T05:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-08-24T05:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-08-24T05:00:00.000Z",
+       "estimated_start_date": "2026-08-25T03:27:06.000Z",
+       "estimated_end_date": "2026-08-27T05:00:00.000Z",
+       "fulfilled_date": "2026-08-25T20:15:28.000Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "01f27510-a02f-11f1-bb71-4d865f885df0",
+       "order_line_key": "867777501699231781558370089318",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "line_type": "REGULARITEM",
+       "unique_key": "525658217671667665721669624713_STAT_ORDER_PICKED_UP_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "74771066",
+        "description": "Sample item 24"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "227519152558525",
+   "order_date": "2026-07-07T18:45:59.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "19590b1c-7a34-11f1-ab8f-0a106aa55292",
+     "first_name": "Test",
+     "last_name": "Guest",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 35.62
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "a08320a34fca9b00acc3085a7840d6cb5f00e9d5fb922abfd401b5113e5bbd1c",
+     "sorting_key": 4,
+     "grouping_metadata": {
+      "fulfillment_type": "ShipToHome",
+      "tracking_number": "C52284065473093",
+      "status": "STAT_DELIVERED",
+      "estimated_delivery_date": "2026-07-10T05:00:00.000Z",
+      "address_id": "19590b1c-7a34-11f1-ab8f-0a106aa55292",
+      "status_date": "2026-07-11T01:39:00Z",
+      "fulfillment_method": "Standard",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "19590b1c-7a34-11f1-ab8f-0a106aa55292",
+      "fulfillment_type": "ShipToHome",
+      "fulfillment_method": "Standard",
+      "pre_order": false,
+      "status": {
+       "code": "3700.7777",
+       "key": "STAT_DELIVERED",
+       "date": "2026-07-11T01:39:00Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-07-10T05:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-07-10T05:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-07-10T05:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-07-10T05:00:00.000Z",
+       "estimated_start_date": "2026-07-11T01:39:00Z",
+       "estimated_end_date": "2026-07-11T01:39:00Z",
+       "fulfilled_date": "2026-07-11T01:39:00Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "b166ef81-796f-11f1-8d63-c5c6a772bec4",
+       "order_line_key": "905131683083227943891421080809",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "unique_key": "379466297663669331183521522851_STAT_DELIVERED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "73007428",
+        "description": "Sample item 25"
+       },
+       "cancellation": {}
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  },
+  {
+   "order_number": "396810313593713",
+   "order_date": "2026-06-09T23:38:06.000Z",
+   "order_type": "Sales",
+   "order_placed_source": "GOM",
+   "tenant_key": "Target.com",
+   "softdecline_order": false,
+   "hard_decline_order": false,
+   "rescheduled_order": false,
+   "target_plus": false,
+   "addresses": [
+    {
+     "address_id": "446c19e3-645c-11f1-a073-0a105a358a69",
+     "first_name": "Test",
+     "state": "CA",
+     "zip_code": "00000-0000",
+     "masked": false
+    },
+    {
+     "types": [
+      "BILLING"
+     ],
+     "masked": false
+    }
+   ],
+   "summary": {
+    "grand_total": 40.84
+   },
+   "order_modification_attributes": {
+    "address_modification_eligible": false,
+    "address_modification_requested": false,
+    "payment_modification_eligible": false,
+    "payment_modification_requested": false
+   },
+   "packages": [
+    {
+     "unique_key": "49f57a1d3bb6d06a6aef99844a0440711bce14edad39347a337c5e25ff51abb9",
+     "sorting_key": 3,
+     "grouping_metadata": {
+      "fulfillment_type": "StorePickup",
+      "status": "STAT_ORDER_PICKED_UP",
+      "estimated_delivery_date": "2026-06-09T05:00:00.000Z",
+      "node_id": "2767",
+      "address_id": "446c19e3-645c-11f1-a073-0a105a358a69",
+      "status_date": "2026-06-10T17:06:54.000Z",
+      "fulfillment_method": "Store Pickup",
+      "cancellation": {}
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": true
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "446c19e3-645c-11f1-a073-0a105a358a69",
+      "fulfillment_type": "StorePickup",
+      "fulfillment_method": "Store Pickup",
+      "node_id": "2767",
+      "pre_order": false,
+      "status": {
+       "code": "3700.003",
+       "key": "STAT_ORDER_PICKED_UP",
+       "date": "2026-06-10T17:06:54.000Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-06-09T05:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-06-09T05:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-06-09T05:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-06-09T05:00:00.000Z",
+       "estimated_start_date": "2026-06-10T00:21:43.000Z",
+       "estimated_end_date": "2026-06-12T05:00:00.000Z",
+       "fulfilled_date": "2026-06-10T17:06:54.000Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "e9544a61-6451-11f1-8882-456dcb3b3056",
+       "order_line_key": "072552845547720845668965265310",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "unique_key": "179387290447796622855938413765_STAT_ORDER_PICKED_UP_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "40483475",
+        "description": "Sample item 26"
+       },
+       "cancellation": {}
+      },
+      {
+       "order_line_id": "3c0045b1-6453-11f1-9103-c1dd787c52d5",
+       "order_line_key": "259947117661900186492011740522",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "unique_key": "766108274037451975018441559742_STAT_ORDER_PICKED_UP_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "73251982",
+        "description": "Sample item 27"
+       },
+       "cancellation": {}
+      }
+     ]
+    },
+    {
+     "unique_key": "310e5f7278e5d64009022fbb931813837161c6caab7208629f6fb5f3ee9b5c3a",
+     "sorting_key": 50,
+     "grouping_metadata": {
+      "fulfillment_type": "StorePickup",
+      "status": "STAT_CANCELED",
+      "estimated_delivery_date": "2026-06-09T05:00:00.000Z",
+      "node_id": "2767",
+      "address_id": "446c19e3-645c-11f1-a073-0a105a358a69",
+      "status_date": "2026-06-13T00:24:37.000Z",
+      "fulfillment_method": "Store Pickup",
+      "cancellation": {
+       "cancel_reason_code": "GUEST_CANCEL_REPROMISE",
+       "cancel_reason_text": "Purchased it at another Target store",
+       "cancel_reason_code_description": "Guest initiated the cancel"
+      }
+     },
+     "package_indicators": {
+      "contain_registry_item": false,
+      "contain_usps_address": false,
+      "contain_free_gift": false,
+      "contain_xaa_citizens_one_item": false,
+      "contain_mobile_carrier_type_item": false,
+      "contain_adult_beverage_items": false,
+      "repromise_requested": false,
+      "validate_returns": false
+     },
+     "eligibility": {
+      "cancellable": false,
+      "requestable_for_cancellation": false,
+      "item_modification": false,
+      "return_cancellable": false,
+      "repromise": false,
+      "repromise_shipping": false,
+      "pickup_extend_modification": false,
+      "nudge_to_extend_pickup": false,
+      "nominee_modification": false,
+      "approve_delay": false
+     },
+     "fulfillment": {
+      "address_id": "446c19e3-645c-11f1-a073-0a105a358a69",
+      "fulfillment_type": "StorePickup",
+      "fulfillment_method": "Store Pickup",
+      "node_id": "2767",
+      "pre_order": false,
+      "status": {
+       "code": "9000",
+       "key": "STAT_CANCELED",
+       "date": "2026-06-13T00:24:37.000Z"
+      },
+      "fulfillment_dates": {
+       "guest_promised_delivery_start_date": "2026-06-09T05:00:00.000Z",
+       "guest_promised_delivery_end_date": "2026-06-09T05:00:00.000Z",
+       "original_guest_promised_delivery_start_date": "2026-06-09T05:00:00.000Z",
+       "original_guest_promised_delivery_end_date": "2026-06-09T05:00:00.000Z"
+      }
+     },
+     "order_lines": [
+      {
+       "order_line_id": "eca27f70-645b-11f1-8e20-b96858e89e94",
+       "order_line_key": "266071150063700322576722112435",
+       "original_quantity": 1.0,
+       "quantity": 1.0,
+       "unique_key": "998892232700635838120810478032_STAT_CANCELED_3",
+       "line_indicators": {
+        "free_gift": false,
+        "gift_wrap": false,
+        "cancellation_requested": false,
+        "qualified_medical_expense": false,
+        "virtual_bundle_component": false
+       },
+       "item": {
+        "tcin": "7612369943",
+        "description": "Sample item 28"
+       },
+       "cancellation": {
+        "cancel_reason_code": "GUEST_CANCEL_REPROMISE",
+        "cancel_reason_text": "Purchased it at another Target store",
+        "cancel_reason_code_description": "Guest initiated the cancel"
+       }
+      }
+     ]
+    }
+   ],
+   "order_indicators": {
+    "contain_ltl": false,
+    "contain_carrier_device": false,
+    "contain_invoiced_lines": false,
+    "enable_concierge": true
+   },
+   "virtual_bundle_count": 0
+  }
+ ],
+ "total_orders": 25,
+ "total_pages": 3,
+ "request": {
+  "page_number": 1,
+  "page_size": 10,
+  "order_purchase_type": "ONLINE"
+ }
+}

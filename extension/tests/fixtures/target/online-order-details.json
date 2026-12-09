@@ -1,0 +1,571 @@
+{
+ "order_number": "320161720633436",
+ "order_key": "820868027949662555285394305730",
+ "external_order_number": "422037677675897",
+ "order_date": "2026-11-24T20:55:56.000Z",
+ "order_type": "Sales",
+ "order_sub_type": "Regular",
+ "order_placed_source": "GOM",
+ "entry_type": "10",
+ "purchased_as_guest": false,
+ "fraud_status": "SUCCESS",
+ "tenant_key": "Target.com",
+ "softdecline_order": false,
+ "hard_decline_order": false,
+ "rescheduled_order": false,
+ "refund_restriction_hold": false,
+ "order_modification_attributes": {
+  "address_modification_eligible": false,
+  "address_modification_requested": false,
+  "payment_modification_eligible": false,
+  "payment_modification_requested": false
+ },
+ "payments": [
+  {
+   "amount": 47.41,
+   "card_number": "0000",
+   "payment_type": "TARGETDEBIT",
+   "payment_subtype": "NONE",
+   "guest_display_payment_type": "Target Circle Debit Card",
+   "primary_tender": true
+  }
+ ],
+ "addresses": [
+  {
+   "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+   "first_name": "Test",
+   "last_name": "Guest",
+   "address_line1": "1 Example St",
+   "city": "Exampleville",
+   "state": "CA",
+   "zip_code": "00000-0000",
+   "country": "US",
+   "phone_number": "(555) 555-0100",
+   "types": [
+    "SHIPPING"
+   ],
+   "masked": false
+  },
+  {
+   "address_id": "7250caa6-e849-11f1-97aa-0a101be70236",
+   "first_name": "Test",
+   "last_name": "Guest",
+   "address_line1": "1 Example St",
+   "city": "Exampleville",
+   "state": "CA",
+   "zip_code": "00000-0000",
+   "country": "US",
+   "types": [
+    "BILLING"
+   ],
+   "masked": false
+  }
+ ],
+ "summary": {
+  "total_items": 5,
+  "grand_total": 47.41,
+  "total_adjustments": 7.27,
+  "total_giftwrap_charges": 0.0,
+  "total_product_price": 50.09,
+  "total_shipping_adjustments": 5.99,
+  "total_shipping_charges": 5.99,
+  "total_taxes": 4.59,
+  "total_regional_fees": 0.0,
+  "shipping_to_state": [],
+  "adjustments": [
+   {
+    "promo_id": "140841154",
+    "promo_description": "Target Circle Card 5%",
+    "promo_value": 2.25,
+    "short_description": "5% off",
+    "charge_admin_name": "RR00_REDCard 5% (all locs except Indiana - includes liquor)"
+   },
+   {
+    "promo_id": "889584162",
+    "promo_description": "Buy 2 get 1 free select books & music",
+    "promo_value": 5.02,
+    "short_description": "Buy2Get1 Free",
+    "charge_admin_name": "OTH0_DWA Nov wk 4 - B2G1 music & books  -BF"
+   }
+  ],
+  "regional_fees": [],
+  "fulfillment_charges": [
+   {
+    "type": "SHIPPING",
+    "name": "Shipping",
+    "value": 0.0
+   }
+  ],
+  "taxes": [
+   {
+    "type": "Price",
+    "name": "SALES TAX",
+    "value": 4.59
+   }
+  ],
+  "handling_fee": 0.0
+ },
+ "packages": [
+  {
+   "grouping_metadata": {
+    "fulfillment_type": "ShipToHome",
+    "tracking_number": "3ZWA91838477514764",
+    "status": "STAT_DELIVERED",
+    "estimated_delivery_date": "2026-11-27T06:00:00.000Z",
+    "node_id": "692",
+    "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+    "status_date": "2026-11-25T20:02:58Z",
+    "fulfillment_method": "2-day",
+    "status_code": "3700.7777",
+    "cancellation": {}
+   },
+   "unique_key": "5aab3827916a35d5ecb47dce75b1f5e0639c66e72706f767efafe5b5f3f6e6d5",
+   "shipment": {
+    "shipment_number": "9559945886118",
+    "release_id": "46634593187747",
+    "shipment_status": "Early",
+    "vcd_number": "897-005-784",
+    "carrier": "UPSN",
+    "tracking_number": "3ZWA91838477514764",
+    "receipt_id": "7308-4940-3354-4533-1",
+    "gift_receipt_id": "2-7286-7090-4168-3354-3",
+    "self_receipt_id": "0-8598-0739-8979-6879-1",
+    "display_tracking": false,
+    "consolidated_order": false,
+    "routing": "NS",
+    "has_shipment_edits": false,
+    "level_of_service": {
+     "service_code": "G2",
+     "service_name": "STANDARD"
+    }
+   },
+   "package_indicators": {
+    "contain_registry_item": false,
+    "contain_usps_address": false,
+    "contain_free_gift": false,
+    "contain_xaa_citizens_one_item": false,
+    "contain_mobile_carrier_type_item": false,
+    "contain_adult_beverage_items": false,
+    "repromise_requested": false,
+    "validate_returns": true
+   },
+   "eligibility": {
+    "cancellable": false,
+    "requestable_for_cancellation": false,
+    "item_modification": false,
+    "return_cancellable": false,
+    "repromise": false,
+    "repromise_shipping": false,
+    "pickup_extend_modification": false,
+    "nudge_to_extend_pickup": false,
+    "nominee_modification": false,
+    "approve_delay": false
+   },
+   "fulfillment": {
+    "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+    "fulfillment_type": "ShipToHome",
+    "fulfillment_method": "2-day",
+    "node_id": "692",
+    "status": {
+     "code": "3700.7777",
+     "key": "STAT_DELIVERED",
+     "date": "2026-11-25T20:02:58Z"
+    },
+    "fulfillment_dates": {
+     "guest_promised_delivery_start_date": "2026-11-27T10:00:00.000Z",
+     "guest_promised_delivery_end_date": "2026-11-27T10:00:00.000Z",
+     "original_guest_promised_delivery_start_date": "2026-11-27T06:00:00.000Z",
+     "original_guest_promised_delivery_end_date": "2026-11-27T10:00:00.000Z",
+     "estimated_start_date": "2026-11-25T20:02:58Z",
+     "estimated_end_date": "2026-11-25T20:02:58Z",
+     "fulfilled_date": "2026-11-25T20:02:58Z"
+    },
+    "delivery_preference": {
+     "early_delivery_allowed": false,
+     "door_delivery_required": false
+    },
+    "pre_order": false
+   },
+   "order_lines": [
+    {
+     "order_line_id": "b7d51341-e848-11f1-a428-e146ae7dad80",
+     "order_line_key": "000233864457405198431571591913",
+     "original_quantity": 1.0,
+     "quantity": 1.0,
+     "line_type": "REGULARITEM",
+     "line_number": 3,
+     "unique_key": "930083355661689576670606746413_STAT_DELIVERED_3",
+     "line_indicators": {
+      "free_gift": false,
+      "gift_wrap": false,
+      "cancellation_requested": false,
+      "qualified_medical_expense": false,
+      "virtual_bundle_component": false
+     },
+     "relationships": [
+      {}
+     ],
+     "item": {
+      "tcin": "30915577",
+      "description": "Sample item 1 (Books - Mmbv)",
+      "original_unit_price": 10.52,
+      "unit_price": 10.52,
+      "list_price": 10.52,
+      "max_price": false,
+      "buy_unit_of_measure": "Each",
+      "max_purchase_limit": 10,
+      "bundle_parent": false,
+      "fragile": false,
+      "ship_in_original_container": false,
+      "item_return_eligibility": {
+       "return_method": "Mail In or Store",
+       "ltl_item": false
+      },
+      "product_classification": {
+       "product_type_name": "ELECTRONICS",
+       "product_subtype_name": "Books - MMBV"
+      },
+      "availability": {
+       "in_stock": false
+      }
+     },
+     "cancellation": {},
+     "quantity_keys": [
+      "1"
+     ]
+    }
+   ],
+   "sorting_key": 4
+  },
+  {
+   "grouping_metadata": {
+    "fulfillment_type": "ShipToHome",
+    "tracking_number": "3Z623WY4YW99896136",
+    "status": "STAT_DELIVERED",
+    "estimated_delivery_date": "2026-12-04T06:00:00.000Z",
+    "node_id": "LDOB",
+    "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+    "status_date": "2026-12-02T19:13:04Z",
+    "fulfillment_method": "Standard",
+    "status_code": "3700.7777",
+    "cancellation": {}
+   },
+   "unique_key": "6e537d1b51ec45067d830d6dc95a3c3ac6e3a05a6a3223825242d4772356aeb5",
+   "shipment": {
+    "shipment_number": "72552594240616245259",
+    "release_id": "72606663232655",
+    "shipment_status": "Early",
+    "vcd_number": "897-005-784",
+    "carrier": "UPSN",
+    "tracking_number": "3Z623WY4YW99896136",
+    "receipt_id": "0184-4940-4040-9529-1",
+    "gift_receipt_id": "2-7531-7090-1820-0628-3",
+    "self_receipt_id": "0-5595-0739-5100-3379-1",
+    "display_tracking": true,
+    "consolidated_order": false,
+    "routing": "SP",
+    "has_shipment_edits": false,
+    "level_of_service": {
+     "service_code": "G2",
+     "service_name": "STANDARD"
+    }
+   },
+   "package_indicators": {
+    "contain_registry_item": false,
+    "contain_usps_address": false,
+    "contain_free_gift": false,
+    "contain_xaa_citizens_one_item": false,
+    "contain_mobile_carrier_type_item": false,
+    "contain_adult_beverage_items": false,
+    "repromise_requested": false,
+    "validate_returns": true
+   },
+   "eligibility": {
+    "cancellable": false,
+    "requestable_for_cancellation": false,
+    "item_modification": false,
+    "return_cancellable": false,
+    "repromise": false,
+    "repromise_shipping": false,
+    "pickup_extend_modification": false,
+    "nudge_to_extend_pickup": false,
+    "nominee_modification": false,
+    "approve_delay": false
+   },
+   "fulfillment": {
+    "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+    "fulfillment_type": "ShipToHome",
+    "fulfillment_method": "Standard",
+    "node_id": "LDOB",
+    "status": {
+     "code": "3700.7777",
+     "key": "STAT_DELIVERED",
+     "date": "2026-12-02T19:13:04Z"
+    },
+    "fulfillment_dates": {
+     "guest_promised_delivery_start_date": "2026-12-04T10:00:00.000Z",
+     "guest_promised_delivery_end_date": "2026-12-04T10:00:00.000Z",
+     "original_guest_promised_delivery_start_date": "2026-12-04T06:00:00.000Z",
+     "original_guest_promised_delivery_end_date": "2026-12-04T10:00:00.000Z",
+     "estimated_start_date": "2026-12-02T19:13:04Z",
+     "estimated_end_date": "2026-12-02T19:13:04Z",
+     "fulfilled_date": "2026-12-02T19:13:04Z"
+    },
+    "delivery_preference": {
+     "early_delivery_allowed": false,
+     "door_delivery_required": false
+    },
+    "pre_order": false
+   },
+   "order_lines": [
+    {
+     "order_line_id": "3ad9d601-e848-11f1-8bce-1b8dc2c40569",
+     "order_line_key": "547200629138377907835092991874",
+     "original_quantity": 2.0,
+     "quantity": 2.0,
+     "line_type": "REGULARITEM",
+     "line_number": 1,
+     "unique_key": "674238864526154057272395642705_STAT_DELIVERED_9",
+     "line_indicators": {
+      "free_gift": false,
+      "gift_wrap": false,
+      "cancellation_requested": false,
+      "qualified_medical_expense": false,
+      "virtual_bundle_component": false
+     },
+     "relationships": [
+      {}
+     ],
+     "item": {
+      "tcin": "7706744046",
+      "description": "Sample item 2 (Books - Mmbv)",
+      "original_unit_price": 5.02,
+      "unit_price": 5.02,
+      "list_price": 5.02,
+      "max_price": false,
+      "buy_unit_of_measure": "Each",
+      "max_purchase_limit": 10,
+      "bundle_parent": false,
+      "fragile": false,
+      "ship_in_original_container": false,
+      "item_return_eligibility": {
+       "return_method": "Mail In or Store",
+       "ltl_item": false
+      },
+      "product_classification": {
+       "product_type_name": "ELECTRONICS",
+       "product_subtype_name": "Books - MMBV"
+      },
+      "availability": {
+       "in_stock": false
+      }
+     },
+     "cancellation": {},
+     "quantity_keys": [
+      "2",
+      "1"
+     ]
+    }
+   ],
+   "sorting_key": 4
+  },
+  {
+   "grouping_metadata": {
+    "fulfillment_type": "ShipToHome",
+    "tracking_number": "C32505491627700",
+    "status": "STAT_DELIVERED",
+    "estimated_delivery_date": "2026-11-25T06:00:00.000Z",
+    "node_id": "1428",
+    "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+    "status_date": "2026-11-26T23:57:00Z",
+    "fulfillment_method": "2-day",
+    "status_code": "3700.7777",
+    "cancellation": {}
+   },
+   "unique_key": "06133b5c591a3bd1e94223718b5ff6c9c2448ec676480b309f66fa3b596411cd",
+   "shipment": {
+    "shipment_number": "6689238443579",
+    "release_id": "37737741549691",
+    "shipment_status": "Late",
+    "vcd_number": "986-457-474",
+    "carrier": "EMSY",
+    "tracking_number": "C32505491627700",
+    "receipt_id": "9795-4940-8164-1064-1",
+    "gift_receipt_id": "2-4573-7090-9270-7238-3",
+    "self_receipt_id": "0-0774-0739-8719-4896-1",
+    "display_tracking": false,
+    "consolidated_order": false,
+    "routing": "NS",
+    "has_shipment_edits": false,
+    "level_of_service": {
+     "service_code": "G2",
+     "service_name": "STANDARD"
+    }
+   },
+   "package_indicators": {
+    "contain_registry_item": false,
+    "contain_usps_address": false,
+    "contain_free_gift": false,
+    "contain_xaa_citizens_one_item": false,
+    "contain_mobile_carrier_type_item": false,
+    "contain_adult_beverage_items": false,
+    "repromise_requested": false,
+    "validate_returns": true
+   },
+   "eligibility": {
+    "cancellable": false,
+    "requestable_for_cancellation": false,
+    "item_modification": false,
+    "return_cancellable": false,
+    "repromise": false,
+    "repromise_shipping": false,
+    "pickup_extend_modification": false,
+    "nudge_to_extend_pickup": false,
+    "nominee_modification": false,
+    "approve_delay": false
+   },
+   "fulfillment": {
+    "address_id": "7250caa9-e849-11f1-97aa-0a101be70236",
+    "fulfillment_type": "ShipToHome",
+    "fulfillment_method": "2-day",
+    "node_id": "1428",
+    "status": {
+     "code": "3700.7777",
+     "key": "STAT_DELIVERED",
+     "date": "2026-11-26T23:57:00Z"
+    },
+    "fulfillment_dates": {
+     "guest_promised_delivery_start_date": "2026-11-25T10:00:00.000Z",
+     "guest_promised_delivery_end_date": "2026-11-25T10:00:00.000Z",
+     "original_guest_promised_delivery_start_date": "2026-11-25T06:00:00.000Z",
+     "original_guest_promised_delivery_end_date": "2026-11-25T10:00:00.000Z",
+     "estimated_start_date": "2026-11-26T23:57:00Z",
+     "estimated_end_date": "2026-11-26T23:57:00Z",
+     "fulfilled_date": "2026-11-26T23:57:00Z"
+    },
+    "delivery_preference": {
+     "early_delivery_allowed": false,
+     "door_delivery_required": false
+    },
+    "pre_order": false
+   },
+   "order_lines": [
+    {
+     "order_line_id": "62a08661-e849-11f1-b937-698a95b6d756",
+     "order_line_key": "799908910506764506240553378061",
+     "original_quantity": 1.0,
+     "quantity": 1.0,
+     "line_type": "REGULARITEM",
+     "line_number": 4,
+     "unique_key": "461373676563039992812523177371_STAT_DELIVERED_3",
+     "line_indicators": {
+      "free_gift": false,
+      "gift_wrap": false,
+      "cancellation_requested": false,
+      "qualified_medical_expense": false,
+      "virtual_bundle_component": false
+     },
+     "relationships": [
+      {}
+     ],
+     "item": {
+      "tcin": "27521011",
+      "description": "Sample item 3 (Beauty Care Products)",
+      "original_unit_price": 19.49,
+      "unit_price": 19.49,
+      "list_price": 25.99,
+      "max_price": false,
+      "buy_unit_of_measure": "Each",
+      "max_purchase_limit": 10,
+      "bundle_parent": false,
+      "fragile": false,
+      "ship_in_original_container": false,
+      "item_return_eligibility": {
+       "return_method": "Mail In or Store",
+       "ltl_item": false
+      },
+      "variation_themes": [
+       {
+        "name": "Size",
+        "value": "1.3 fl oz"
+       }
+      ],
+      "product_classification": {
+       "product_type_name": "HEALTH AND BEAUTY",
+       "product_subtype_name": "beauty care products"
+      },
+      "availability": {
+       "in_stock": false
+      }
+     },
+     "cancellation": {},
+     "quantity_keys": [
+      "1"
+     ]
+    },
+    {
+     "order_line_id": "b22aba30-e848-11f1-8c12-13302e1178dd",
+     "order_line_key": "740663154881440401184945014747",
+     "original_quantity": 1.0,
+     "quantity": 1.0,
+     "line_type": "REGULARITEM",
+     "line_number": 2,
+     "unique_key": "050112945796955258484939024720_STAT_DELIVERED_3",
+     "line_indicators": {
+      "free_gift": false,
+      "gift_wrap": false,
+      "cancellation_requested": false,
+      "qualified_medical_expense": false,
+      "virtual_bundle_component": false
+     },
+     "relationships": [
+      {}
+     ],
+     "item": {
+      "tcin": "01510120",
+      "description": "Sample item 4 (Books - Mmbv)",
+      "original_unit_price": 10.04,
+      "unit_price": 10.04,
+      "list_price": 10.04,
+      "max_price": false,
+      "buy_unit_of_measure": "Each",
+      "max_purchase_limit": 10,
+      "bundle_parent": false,
+      "fragile": false,
+      "ship_in_original_container": false,
+      "item_return_eligibility": {
+       "return_method": "Mail In or Store",
+       "ltl_item": false
+      },
+      "product_classification": {
+       "product_type_name": "ELECTRONICS",
+       "product_subtype_name": "Books - MMBV"
+      },
+      "availability": {
+       "in_stock": false
+      }
+     },
+     "cancellation": {},
+     "quantity_keys": [
+      "1"
+     ]
+    }
+   ],
+   "sorting_key": 4
+  }
+ ],
+ "order_indicators": {
+  "contain_ltl": false,
+  "contain_carrier_device": false,
+  "contain_invoiced_lines": true,
+  "enable_concierge": true
+ },
+ "target_plus": false,
+ "membership": {
+  "paid_membership_order": false
+ },
+ "snap_charge_more": {
+  "eligibility": false
+ },
+ "guest_pii_data_deleted": false
+}

@@ -1,0 +1,2245 @@
+{
+ "metadata": {
+  "total_time": 461,
+  "guest_type": "P"
+ },
+ "total_orders": 127,
+ "total_pages": 13,
+ "orders": [
+  {
+   "placed_date": "2026-12-02T14:21:44-06:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "21.04"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "26409867"
+     },
+     "item": {
+      "tcin": "26409867",
+      "description": "Sample item 29",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "53515227"
+     },
+     "item": {
+      "tcin": "53515227",
+      "description": "Sample item 30",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "56300661"
+     },
+     "item": {
+      "tcin": "56300661",
+      "description": "Sample item 31",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "6735-3089-5180-0719",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-11-30T15:08:24-06:00",
+   "order_type": "EXCHANGE",
+   "transaction_type": "REGULAR_EXCHANGE",
+   "summary": {
+    "grand_total": "0.00"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "64056660"
+     },
+     "item": {
+      "tcin": "64056660",
+      "description": "Sample item 32",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "2001-3089-8691-5873",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-11-30T14:54:40-06:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "31.02"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "70142764"
+     },
+     "item": {
+      "tcin": "70142764",
+      "description": "Sample item 33",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "REFUND_ISSUED_REGULAR_EXCHANGE",
+      "name": "78989969"
+     },
+     "item": {
+      "tcin": "78989969",
+      "description": "Sample item 34",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "transaction_type": "REGULAR_EXCHANGE",
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "21157764"
+     },
+     "item": {
+      "tcin": "21157764",
+      "description": "Sample item 35",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "2001-3089-1332-4653",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-11-30T13:10:00-06:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "109.65"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "18781859"
+     },
+     "item": {
+      "tcin": "18781859",
+      "description": "Sample item 36",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "45403472"
+     },
+     "item": {
+      "tcin": "45403472",
+      "description": "Sample item 37",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 2,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "64212156"
+     },
+     "item": {
+      "tcin": "64212156",
+      "description": "Sample item 38",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 5,
+     "original_quantity": 2,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "42477652"
+     },
+     "item": {
+      "tcin": "42477652",
+      "description": "Sample item 39",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 7,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "28738250"
+     },
+     "item": {
+      "tcin": "28738250",
+      "description": "Sample item 40",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 8,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "62786298"
+     },
+     "item": {
+      "tcin": "62786298",
+      "description": "Sample item 41",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 9,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "50685957"
+     },
+     "item": {
+      "tcin": "50685957",
+      "description": "Sample item 42",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 10,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "05893477"
+     },
+     "item": {
+      "tcin": "05893477",
+      "description": "Sample item 43",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 11,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "11308844"
+     },
+     "item": {
+      "tcin": "11308844",
+      "description": "Sample item 44",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 12,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "26289450"
+     },
+     "item": {
+      "tcin": "26289450",
+      "description": "Sample item 45",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 13,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "52525789"
+     },
+     "item": {
+      "tcin": "52525789",
+      "description": "Sample item 46",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 14,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "38645876"
+     },
+     "item": {
+      "tcin": "38645876",
+      "description": "Sample item 47",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 15,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "79169408"
+     },
+     "item": {
+      "tcin": "79169408",
+      "description": "Sample item 48",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 16,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "05226619"
+     },
+     "item": {
+      "tcin": "05226619",
+      "description": "Sample item 49",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 17,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "77122410"
+     },
+     "item": {
+      "tcin": "77122410",
+      "description": "Sample item 50",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 18,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "99814487"
+     },
+     "item": {
+      "tcin": "99814487",
+      "description": "Sample item 51",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "2001-3089-2277-0116",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-11-20T14:03:15-06:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "189.95"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "49562324"
+     },
+     "item": {
+      "tcin": "49562324",
+      "description": "Sample item 52",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "59327651"
+     },
+     "item": {
+      "tcin": "59327651",
+      "description": "Sample item 53",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "86791830"
+     },
+     "item": {
+      "tcin": "86791830",
+      "description": "Sample item 54",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 4,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "49341085"
+     },
+     "item": {
+      "tcin": "49341085",
+      "description": "Sample item 55",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 5,
+     "original_quantity": 2,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "23949749"
+     },
+     "item": {
+      "tcin": "23949749",
+      "description": "Sample item 56",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 6,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "56776715"
+     },
+     "item": {
+      "tcin": "56776715",
+      "description": "Sample item 57",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 7,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "30332715"
+     },
+     "item": {
+      "tcin": "30332715",
+      "description": "Sample item 58",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 9,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "72744098"
+     },
+     "item": {
+      "tcin": "72744098",
+      "description": "Sample item 59",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 10,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "00006438"
+     },
+     "item": {
+      "tcin": "00006438",
+      "description": "Sample item 60",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 11,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "39474227"
+     },
+     "item": {
+      "tcin": "39474227",
+      "description": "Sample item 61",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 12,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "14226884"
+     },
+     "item": {
+      "tcin": "14226884",
+      "description": "Sample item 62",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 13,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "11528836"
+     },
+     "item": {
+      "tcin": "11528836",
+      "description": "Sample item 63",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 14,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "10556694"
+     },
+     "item": {
+      "tcin": "10556694",
+      "description": "Sample item 64",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 15,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "92703335"
+     },
+     "item": {
+      "tcin": "92703335",
+      "description": "Sample item 65",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 16,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "42356696"
+     },
+     "item": {
+      "tcin": "42356696",
+      "description": "Sample item 23",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 17,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "3482021815"
+     },
+     "item": {
+      "tcin": "3482021815",
+      "description": "Sample item 66",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 18,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "REFUND_ISSUED",
+      "name": "05273544"
+     },
+     "item": {
+      "tcin": "05273544",
+      "description": "Sample item 67",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 19,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "16214750"
+     },
+     "item": {
+      "tcin": "16214750",
+      "description": "Sample item 68",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 20,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "40696574"
+     },
+     "item": {
+      "tcin": "40696574",
+      "description": "Sample item 69",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 21,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "20998570"
+     },
+     "item": {
+      "tcin": "20998570",
+      "description": "Sample item 70",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 22,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "00300895"
+     },
+     "item": {
+      "tcin": "00300895",
+      "description": "Sample item 71",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 23,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "57777973"
+     },
+     "item": {
+      "tcin": "57777973",
+      "description": "Sample item 72",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 24,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "44047258"
+     },
+     "item": {
+      "tcin": "44047258",
+      "description": "Sample item 73",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "3416-3089-4913-8615",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-11-16T13:28:11-06:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "49.93"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "33358496"
+     },
+     "item": {
+      "tcin": "33358496",
+      "description": "Sample item 74",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "44451370"
+     },
+     "item": {
+      "tcin": "44451370",
+      "description": "Sample item 75",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "35442574"
+     },
+     "item": {
+      "tcin": "35442574",
+      "description": "Sample item 76",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 4,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "11308844"
+     },
+     "item": {
+      "tcin": "11308844",
+      "description": "Sample item 44",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 5,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "04552597"
+     },
+     "item": {
+      "tcin": "04552597",
+      "description": "Sample item 77",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 6,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "93089569"
+     },
+     "item": {
+      "tcin": "93089569",
+      "description": "Sample item 78",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 7,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "62550182"
+     },
+     "item": {
+      "tcin": "62550182",
+      "description": "Sample item 79",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 8,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "98398005"
+     },
+     "item": {
+      "tcin": "98398005",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false,
+      "description": "Sample item 80"
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "2886-3089-1726-1275",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-11-05T14:16:08-06:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "109.82"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "01055967"
+     },
+     "item": {
+      "tcin": "01055967",
+      "description": "Sample item 81",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "30344059"
+     },
+     "item": {
+      "tcin": "30344059",
+      "description": "Sample item 9",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "98885019"
+     },
+     "item": {
+      "tcin": "98885019",
+      "description": "Sample item 82",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 4,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "79956677"
+     },
+     "item": {
+      "tcin": "79956677",
+      "description": "Sample item 83",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 5,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "67420109"
+     },
+     "item": {
+      "tcin": "67420109",
+      "description": "Sample item 84",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 6,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "93832750"
+     },
+     "item": {
+      "tcin": "93832750",
+      "description": "Sample item 85",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 7,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "02612018"
+     },
+     "item": {
+      "tcin": "02612018",
+      "description": "Sample item 86",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 8,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "76902813"
+     },
+     "item": {
+      "tcin": "76902813",
+      "description": "Sample item 87",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 9,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "98398005"
+     },
+     "item": {
+      "tcin": "98398005",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false,
+      "description": "Sample item 80"
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "5250-3089-4913-3571",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-10-27T11:49:04-05:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "25.91"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "88924942"
+     },
+     "item": {
+      "tcin": "88924942",
+      "description": "Sample item 88",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "38645876"
+     },
+     "item": {
+      "tcin": "38645876",
+      "description": "Sample item 47",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "74811506"
+     },
+     "item": {
+      "tcin": "74811506",
+      "description": "Sample item 89",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "7967-3089-2540-3477",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-10-24T18:05:53-05:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "5.24"
+   },
+   "address": [
+    {
+     "first_name": "Berkeley Central",
+     "address_line1": "2187 Shattuck Ave",
+     "city": "Berkeley",
+     "state": "CA",
+     "zip_code": "94704-1308",
+     "country": "US",
+     "phone_number": "5109823726",
+     "type": "STORE",
+     "store_id": "3202"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "83645630"
+     },
+     "item": {
+      "tcin": "83645630",
+      "description": "Sample item 90",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "8147-0239-1899-6290",
+   "store_id": "3202",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  },
+  {
+   "placed_date": "2026-10-21T11:53:56-05:00",
+   "order_type": "STORES",
+   "summary": {
+    "grand_total": "74.67"
+   },
+   "address": [
+    {
+     "first_name": "Oakland-Emeryville",
+     "address_line1": "1555 40th Street",
+     "city": "Emeryville",
+     "state": "CA",
+     "zip_code": "94608-3515",
+     "country": "US",
+     "phone_number": "5102850559",
+     "type": "STORE",
+     "store_id": "2767"
+    }
+   ],
+   "order_lines": [
+    {
+     "line_number": 1,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "55908020"
+     },
+     "item": {
+      "tcin": "55908020",
+      "description": "Sample item 19",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 2,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "75288025"
+     },
+     "item": {
+      "tcin": "75288025",
+      "description": "Sample item 91",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 3,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "83528453"
+     },
+     "item": {
+      "tcin": "83528453",
+      "description": "Sample item 92",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 4,
+     "original_quantity": 2,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "54774547"
+     },
+     "item": {
+      "tcin": "54774547",
+      "description": "Sample item 93",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 5,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "17336710"
+     },
+     "item": {
+      "tcin": "17336710",
+      "description": "Sample item 94",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 6,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "00747981"
+     },
+     "item": {
+      "tcin": "00747981",
+      "description": "Sample item 95",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 7,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "32571684"
+     },
+     "item": {
+      "tcin": "32571684",
+      "description": "Sample item 96",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 8,
+     "original_quantity": 2,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "77952661"
+     },
+     "item": {
+      "tcin": "77952661",
+      "description": "Sample item 97",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 10,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "92722597"
+     },
+     "item": {
+      "tcin": "92722597",
+      "description": "Sample item 98",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 11,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "43221969"
+     },
+     "item": {
+      "tcin": "43221969",
+      "description": "Sample item 99",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 12,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "39621693"
+     },
+     "item": {
+      "tcin": "39621693",
+      "description": "Sample item 100",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    },
+    {
+     "line_number": 14,
+     "original_quantity": 1,
+     "grouping": {
+      "key": "STORE_PURCHASE",
+      "name": "34638686"
+     },
+     "item": {
+      "tcin": "34638686",
+      "description": "Sample item 101",
+      "max_purchase_limit": 0,
+      "minimum_age": 0,
+      "environmentally_sensitive": false,
+      "item_serialized": false,
+      "is_scheduled_delivery": false,
+      "is_max_price": false,
+      "is_sale_price": false,
+      "is_price_overridden": false
+     },
+     "qualified_medical_expense": false,
+     "is_multiple_packages": false,
+     "is_substituted_parent_line": false,
+     "is_substituted_child_line": false
+    }
+   ],
+   "order_purchase_type": "STORE",
+   "store_receipt_id": "0028-3089-2540-2002",
+   "store_id": "2767",
+   "is_more_lines": false,
+   "is_return_override": false,
+   "is_refund_restriction_hold": false,
+   "is_third_party_purchase": false,
+   "is_payment_hard_declined": false,
+   "has_adult_beverage_items": false,
+   "pending_returns": false,
+   "virtual_bundle_count": 0
+  }
+ ],
+ "request": {
+  "page_number": 1,
+  "page_size": 10,
+  "shipt_status": true,
+  "order_purchase_type": "STORE",
+  "pending_order": true
+ }
+}

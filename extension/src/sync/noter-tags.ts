@@ -30,19 +30,25 @@ export function noterParentNotes(opts: {
 	orderNumber: string;
 	orderPlacedDate: string | null;
 	splits: ItemSplit[];
-	link: string;
+	/** Shown first in the notes; omitted when there's no stable page to link to. */
+	link?: string | null;
 	currency?: string;
+	/** Tag prefix: "Amazon" (default, the noter's) or another retailer, e.g. "Target" -> #Target-Order-ID. */
+	retailer?: string;
 }): string {
 	const currency = opts.currency ?? "USD";
-	const parts: string[] = [opts.link, NOTER_ORDER_ID_TAG, opts.orderNumber];
+	const r = (opts.retailer ?? "Amazon").replace(/[^A-Za-z0-9]/g, "");
+	const parts: string[] = [];
+	if (opts.link) parts.push(opts.link);
+	parts.push(`#${r}-Order-ID`, opts.orderNumber);
 	const date = noterDate(opts.orderPlacedDate);
-	if (date) parts.push(NOTER_ORDER_DATE_TAG, date);
+	if (date) parts.push(`#${r}-Order-Date`, date);
 	if (opts.splits.length === 1) {
-		parts.push(NOTER_PRODUCT_NAME_TAG, clean(opts.splits[0].title));
+		parts.push(`#${r}-Product-Name`, clean(opts.splits[0].title));
 	} else {
 		opts.splits.forEach((s, i) => {
-			parts.push(`#Amazon-Product-Name-Split-${i + 1}`, clean(s.title));
-			parts.push(`#Amazon-Cost-Split-${i + 1}`, `${currency} ${(Math.abs(s.amountCents) / 100).toFixed(2)}`);
+			parts.push(`#${r}-Product-Name-Split-${i + 1}`, clean(s.title));
+			parts.push(`#${r}-Cost-Split-${i + 1}`, `${currency} ${(Math.abs(s.amountCents) / 100).toFixed(2)}`);
 		});
 	}
 	return parts.join(" ");
